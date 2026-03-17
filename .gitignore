@@ -1,0 +1,33 @@
+# dataset
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.csv
+
+# model files
+*.keras
+*.h5
+
+# python
+__pycache__/
+*.pyc
+
+# env
+venv/# dataset
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.csv
+
+# model files
+*.keras
+*.h5
+
+# python
+__pycache__/
+*.pyc
+
+# env
+venv/
